@@ -1,1 +1,3 @@
-https://github.com/Noxalus/Live-Stream-Chat-Retriever
+Some streamers display chat messages in the overlay on top of stream video. Unfortunatly, as you broadcast to multiple services, the chat messages scattered on these different services.
+
+To solve this problem, I made another project called [Live Stream Chat Retriever](https://github.com/Noxalus/Live-Stream-Chat-Retriever) that will allow you to retrieve all services' messages to display them in a single HTML page in real time.
