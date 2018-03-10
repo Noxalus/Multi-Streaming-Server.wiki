@@ -25,11 +25,11 @@ Rename the `nginx.template.conf` file into `nginx.conf`:
 
 And change all variables between curly braces ``{{ }}`` like:
 
-- **{{ my_ip_address }}**: the IP address of the device that will record and send video stream
-- **{{ youtube_key }}**: your Youtube stream key
-- **{{ twitch_key }}**: your Twitch stream key
-- **{{ dailymotion_key }}**: your Dailymotion stream key
-- **{{ hitbox_key }}**: your Hitbox stream key
+- **{{ my_ip_address }}**: the IP address of the device that will record and send video stream (IPv4, can be obtain [here](http://whatismyip.host/))
+- **{{ youtube_key }}**: your Youtube stream key (mine looks like that: `XXXX-XXXX-XXXX-XXXX`)
+- **{{ twitch_key }}**: your Twitch stream key (mine looks like that: `live_00000000_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`)
+- **{{ dailymotion_key }}**: your Dailymotion stream key (mine looks like that: `XXXXXXX?auth=XXXX_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`)
+- **{{ hitbox_key }}**: your Hitbox stream key (mine looks like that: `noxalus?key=XXXXXXXX`)
 
 ## Execute `bootstrap.sh` script
 
@@ -40,4 +40,8 @@ Press `ENTER` when asked by the script until the installation is complete.
 ## Make sure the RTMP server is running
 
 You just need to access to the http://yourdomain:8080/stat page to see if the RTMP server is running.
+
+## Send video stream to your server
+
+Open your favorite live stream software and use the following RTMP URL: `rtmp://yourdomain:1935/live` to broadcast your stream to all services specified in the `nginx.conf` file.
 
