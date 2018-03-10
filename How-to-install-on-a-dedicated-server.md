@@ -1,6 +1,6 @@
 If you own your own dedicated server, you could install the multi streaming server directly on this server to make use of its bandwidth.
 
-Here are the steps to follow for a server with a fresh **Ubuntu 14.04 LTS** installation (it's should be similar for most distribs):
+Here are the steps to follow for a server with a fresh **Ubuntu 14.04 LTS** installation (it's should be similar for most distribs). We need to build a custom version of Nginx that includes a RTMP module, so **make sure that you don't already have an installation of Nginx running on your system before starting!**
 
 ## Install Git
 
