@@ -1,1 +1,29 @@
-TODO
+If you own your own dedicated server, you could install the multi streaming server directly on this server to make use of its bandwidth.
+
+Here are the steps to follow for a server with a fresh **Ubuntu 14.04 LTS** installation (it's should be similar for most distribs):
+
+## Install Git
+
+If Git is not already installed, launch these commands:
+
+```
+sudo apt-get update
+sudo apt-get install git
+```
+
+## Clone the project
+
+Clone the project's files wherever you want, I put mine in my home folder (`~`).
+
+`git clone https://github.com/Noxalus/Multi-Streaming-Server.git`
+
+## Execute `bootstrap.sh` script
+
+`cd Multi-Streaming-Server && chmod +x bootstrap.sh && ./bootstrap.sh`
+
+Press `ENTER` when asked by the script until the installation is complete.
+
+## Make sure the RTMP server is running
+
+You just need to access to the http://yourdomain:8080/stat page to see if the RTMP server is running.
+
