@@ -21,7 +21,7 @@ Clone the project's files wherever you want, I put mine in my home folder (`~`).
 
 Rename the `nginx.template.conf` file into `nginx.conf`:
 
-`mv nginx/conf/nginx.template.conf nginx/conf/nginx.conf`
+`cd Multi-Streaming-Server && mv nginx/conf/nginx.template.conf nginx/conf/nginx.conf`
 
 And change all variables between curly braces ``{{ }}`` like:
 
@@ -33,7 +33,7 @@ And change all variables between curly braces ``{{ }}`` like:
 
 ## Execute `bootstrap.sh` script
 
-`cd Multi-Streaming-Server && chmod +x bootstrap.sh && ./bootstrap.sh`
+`chmod +x bootstrap.sh && ./bootstrap.sh`
 
 Press `ENTER` when asked by the script until the installation is complete.
 
