@@ -15,13 +15,16 @@ sudo apt-get install git
 
 Clone the project's files wherever you want, I put mine in my home folder (`~`).
 
-`git clone https://github.com/Noxalus/Multi-Streaming-Server.git`
+```
+git clone https://github.com/Noxalus/Multi-Streaming-Server.git
+cd Multi-Streaming-Server
+```
 
 ## Create Nginx configuration file
 
 Rename the `nginx.template.conf` file into `nginx.conf`:
 
-`cd Multi-Streaming-Server && mv nginx/conf/nginx.template.conf nginx/conf/nginx.conf`
+`mv nginx/conf/nginx.template.conf nginx/conf/nginx.conf`
 
 And change all variables between curly braces ``{{ }}`` like:
 
