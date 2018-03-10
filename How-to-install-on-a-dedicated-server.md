@@ -17,6 +17,20 @@ Clone the project's files wherever you want, I put mine in my home folder (`~`).
 
 `git clone https://github.com/Noxalus/Multi-Streaming-Server.git`
 
+## Create Nginx configuration file
+
+Rename the `nginx.template.conf` file into `nginx.conf`:
+
+`mv nginx/conf/nginx.template.conf nginx/conf/nginx.conf`
+
+And change all variables between curly braces ``{{ }}`` like:
+
+- **{{ my_ip_address }}**: the IP address of the device that will record and send video stream
+- **{{ youtube_key }}**: your Youtube stream key
+- **{{ twitch_key }}**: your Twitch stream key
+- **{{ dailymotion_key }}**: your Dailymotion stream key
+- **{{ hitbox_key }}**: your Hitbox stream key
+
 ## Execute `bootstrap.sh` script
 
 `cd Multi-Streaming-Server && chmod +x bootstrap.sh && ./bootstrap.sh`
