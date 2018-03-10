@@ -40,6 +40,12 @@ And change all variables between curly braces ``{{ }}`` like:
 
 Press `ENTER` when asked by the script until the installation is complete.
 
+You should see this message at the end:
+
+`Nginx is ready to use.`
+
+If not, make sure your `nginx.conf` file doesn't contain syntax error and check logs into `/usr/local/nginx/logs` folders.
+
 ## Make sure the RTMP server is running
 
 You just need to access to the http://yourdomain:8080/stat page to see if the RTMP server is running.
