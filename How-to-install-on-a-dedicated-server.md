@@ -4,7 +4,7 @@ Here are the steps to follow for a server with a fresh **Ubuntu 14.04 LTS** inst
 
 ## Install Git
 
-If Git is not already installed, launch these commands:
+If Git is not already installed (it's available by default since _Ubuntu 16.04_), launch these commands:
 
 ```
 sudo apt-get update
