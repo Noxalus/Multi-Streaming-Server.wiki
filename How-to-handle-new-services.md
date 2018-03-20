@@ -30,7 +30,7 @@ application facebook {
 
 Note that we append the stream key to the RTMP URL, it's always like that.
 
-Now, we just have to update the `live` application to push the video stream to our new `facebook application`
+Now, we just have to update the `live` application to push the video stream to our new `facebook` application
 
 ```
 application live {
